@@ -1,4 +1,20 @@
 {
  "schema": 1,
- "items": []
+ "items": [
+  {
+   "id": "2026-12-test",
+   "from": "2026-12-27",
+   "until": "2026-12-28",
+   "texts": {
+    "en-CA": {
+     "title": "Test notice",
+     "text": "This is a test of the news page. You can close it."
+    },
+    "fr-CA": {
+     "title": "Message d’essai",
+     "text": "Ceci est un essai de la page des nouvelles. Vous pouvez le fermer."
+    }
+   }
+  }
+ ]
 }
